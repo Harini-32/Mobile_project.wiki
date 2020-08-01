@@ -94,7 +94,7 @@ Using googles places API we get the doctors list which includes name and locatio
 
 ## BODY MASS INDEX:
 
-## Client can check their BMI report whether they normal, overweight or underweight by giving their weight and height details
+The client can check their BMI report whether they normal, overweight or underweight by giving their weight and height details
 
 ![image](https://user-images.githubusercontent.com/60243183/89110452-bc333e80-d418-11ea-86d0-3060acc2afd3.png)
 
