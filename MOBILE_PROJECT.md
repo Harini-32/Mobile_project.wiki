@@ -43,21 +43,21 @@ Places API for the doctor's details
 
 We have used Firebase for authentication and to store login user login data.
 
-Sign-in Methods
+## Sign-in Methods
 
-Sign in with Google 
+### Sign in with Google 
 
 We have enabled Google sign-in method in Firebase and fetched SHA1 fingerprint, and added fingerprint (key) to the firebase application to access Google sign-in method.
 
 ![image](https://user-images.githubusercontent.com/60243183/89110258-f3a0eb80-d416-11ea-86cd-4b8879579ec2.png)
 
-Sign in with Gmail and password  
+### Sign in with Gmail and password  
 
 We have enabled sign-in Email/Password access in Firebase for Email-password sign in.
 
 ![image](https://user-images.githubusercontent.com/60243183/89110271-1f23d600-d417-11ea-8ced-d6026aaac7cf.png)
 
-Sign in with phone 
+### Sign in with phone 
 
 We have also added phone authentication where the user will receive a verification code for login activity.
 
@@ -67,7 +67,7 @@ User login data stores in Firebase.
 
 ![image](https://user-images.githubusercontent.com/60243183/89110305-6e6a0680-d417-11ea-8816-73bd7946d3ea.png)
 
-FUNCTIONALITY:
+## FUNCTIONALITY:
 
 ## DIET PLANNER:
 * Here the client has to enter the number of calories he wants to intake for a week
@@ -96,6 +96,7 @@ Using googles places API we get the doctors list which includes name and locatio
 
 ## Client can check their BMI report whether they normal, overweight or underweight by giving their weight and height details
 
+![image](https://user-images.githubusercontent.com/60243183/89110452-bc333e80-d418-11ea-86d0-3060acc2afd3.png)
 
 ## LAYOUTs
 
@@ -128,3 +129,6 @@ Using googles places API we get the doctors list which includes name and locatio
 ## BMI CALCULATOR
 
 ![](https://github.com/Harini-32/Mobile_project/blob/master/10.png)
+
+## CONCLUSION:
+Implemented an android application called Diet planner which helps users to plan their food intake based on calories. We have made the application user friendly by adding features like BMI calculation and Nearby physicians’ details.
